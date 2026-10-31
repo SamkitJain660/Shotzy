@@ -5,10 +5,11 @@
   "settings-schema": "org.gnome.shell.extensions.shotzy",
   "shell-version": [
     "49",
-    "50"
+    "50",
+    "51"
   ],
   "url": "https://github.com/SamkitJain660/Shotzy",
-  "version": 8,
+  "version": 9,
   "donations": {
     "kofi": "samkitjain",
     "paypal": "SamkitJain308"

@@ -190,7 +190,6 @@ export class ScreenshotOCRController {
             }));
 
             this._copyMenu = new St.BoxLayout({
-                vertical: false,
                 visible: false,
                 reactive: true,
                 style: `
