@@ -4,6 +4,7 @@
   "uuid": "shotzy@SamkitJain660.github.io",
   "settings-schema": "org.gnome.shell.extensions.shotzy",
   "shell-version": [
+    "48",
     "49",
     "50",
     "51"
