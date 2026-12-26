@@ -438,6 +438,7 @@ export default class ShotzyExtension extends Extension {
         }
 
         if (!GLib.find_program_in_path('zbarimg')) {
+            this._showScreenshotMessage('zbarimg is not installed on this machine.');
             return;
         }
 
